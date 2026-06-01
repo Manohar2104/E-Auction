@@ -120,17 +120,7 @@ Default app URL:
   - `POST /delivery/upload/{deliveryId}`
   - `POST /delivery/deliver/{deliveryId}`
 
-## Diagrams
 
-Generated diagrams are available in `docs/diagrams`:
-
-- `state-diagram.png`
-- `activity-diagram.png`
-
-PlantUML source files are also included:
-
-- `state-diagram.puml`
-- `activity-diagram.puml`
 
 ## Notes
 
