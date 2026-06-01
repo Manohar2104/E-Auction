@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: eauction
+
+  profiles:
+    active: dev
+
